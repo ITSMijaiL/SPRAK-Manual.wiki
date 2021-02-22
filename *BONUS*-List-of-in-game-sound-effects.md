@@ -51,7 +51,7 @@ PlaySound("Powerup 3")
 "Sine"
 "Square"
 
-<br>
+---
 
 ( Credits to the user [RavenWorks](https://steamcommunity.com/id/ravenworks) )
 
