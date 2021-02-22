@@ -44,14 +44,14 @@ operations available as FUNCTIONS (see Chapter 5).
 
 There are some more math operators that are quite
 handy, like the following ones:
-
+```
 < # less than
 <= # less than or equal
 > # greater than
 >= # greater than or equal
 == # equal
 != # not equal
-
+```
 They are used similarly to +, -, * and / but
 return true or false as their result:
 
