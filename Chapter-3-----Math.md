@@ -8,12 +8,12 @@ different kinds of math operations in your
 code.
 
 The basic ones are:
-
+```
 + # plus
 - # minus
 * # multiplication
 / # division
-
+```
 These operations can be used in the
 following manner:
 
