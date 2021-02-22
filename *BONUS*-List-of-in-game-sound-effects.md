@@ -50,3 +50,41 @@ PlaySound("Powerup 3")
 
 "Sine"
 "Square"
+
+( Credits to the user [RavenWorks](https://steamcommunity.com/id/ravenworks) )
+
+"Modem 1"
+"Modem 2"
+"Modem 3"
+
+"Startup"
+
+"Complete 1"
+"Complete 2"
+
+"Fail 1"
+"Fail 2"
+
+"Bird"
+
+"Blackbird 1"
+"Blackbird 2"
+"Blackbird 3"
+"Blackbird 4"
+"Blackbird 5"
+
+"Electricity 1"
+"Electricity 2"
+
+"Guardian"
+
+"ComputerSound 1"
+"ComputerSound 2"
+"ComputerSound 3"
+"ComputerSound 4"
+
+"Thunder 1"
+"Thunder 2"
+
+"Atmosphere 1"
+"Atmosphere 2"
