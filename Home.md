@@ -1,5 +1,5 @@
 ##########################################
-# SPRAK PROGRAMMING LANGUAGE MANUAL #
+### SPRAK PROGRAMMING LANGUAGE MANUAL ####
 ##########################################
 
 Programming, what a wonderful thing!
