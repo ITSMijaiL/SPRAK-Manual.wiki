@@ -14,11 +14,11 @@ even refer to different names at different points
 in time, depending on the needs of the program.
 
 Here are some examples of how to create variables:
-
+```
 number x = 10
 string myName = "Simon"
 bool itIsChristmas = false
-
+```
 Notice the words to the left, like 'number', 'string'
 and 'bool'. Those are TYPES and they describe what
 kind of data we want to put inside the variable.
@@ -32,11 +32,11 @@ whatever is on the right side.
 
 Variables can be re-set to other values by using the
 equal sign, like this:
-
+```
 x = 11
 myName = "Simone"
 itIsChristmas = true
-
+```
 This requires the variables to have already been declared
 earlier in the program using the syntax above with
 a type and a name (like 'number x = 10' for example).
@@ -44,8 +44,9 @@ a type and a name (like 'number x = 10' for example).
 If a variable contains a number type it can be changed
 in some additional ways just for convenience, saving
 a few key strokes:
-
+```
 x++ # Increase by one
 x += 10 # Increase by 10
 x-- # Decrease by one
 x -= 20 # Decrease by 20
+```
