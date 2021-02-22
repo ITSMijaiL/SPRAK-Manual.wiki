@@ -7,6 +7,10 @@ e.g
 PlaySound("Powerup 3")
 ```
 
+---
+
+( Credits to the user [Cooper](https://steamcommunity.com/id/Cooper42) )
+
 "Blip 1"
 "Blip 2"
 "Blip 3"
