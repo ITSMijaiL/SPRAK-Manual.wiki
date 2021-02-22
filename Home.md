@@ -17,15 +17,15 @@ the later chapters build upon previous material.
 Here's an overview of what we will go through:
 
 ------------------------
-1. Introduction to problem solving
-2. Variables
-3. Math
-4. Functions
-5. If-statements
-6. Arrays
-7. Loops
-8. Handling text
-9. Objects and methods
+1. [Introduction to problem solving](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-1-----Introduction-to-problem-solving)
+2. [Variables](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-2-----Variables)
+3. [Math](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-3-----Math)
+4. [Functions](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-4-----Functions)
+5. [If-statements](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-5-----If-statements)
+6. [Arrays](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-6-----Arrays)
+7. [Loops](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-7-----Loops)
+8. [Handling/Manipulating text](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-8-----Manipulating-text)
+9. [Objects and methods](https://github.com/ITSMijaiL/SPRAK-Manual/wiki/Chapter-9-----Objects-and-methods)
 ------------------------
 
 The language you will learn is called SPRAK.
